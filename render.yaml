@@ -1,0 +1,12 @@
+# Render deployment config
+services:
+  - type: web
+    name: ai-learning-games
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18.18.0
